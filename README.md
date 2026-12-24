@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mirandadevelopment&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=for-the-badge" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Mirandadevelopment&label=Visitas+ao+perfil&color=0e75b6&style=flat-square" alt="profile views" />
 </p>
 
 <p align="center">
